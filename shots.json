@@ -1,0 +1,8 @@
+{
+  "shots": [
+    {"file": "index.jpg", "title": "Overview — Indonesia in Numbers: headline 2024 KPIs and charts", "width": 1280, "height": 800},
+    {"file": "economy.jpg", "title": "Economy — GDP, inflation and jobs in 2024", "width": 1280, "height": 800},
+    {"file": "people.jpg", "title": "People — age structure, poverty and health in 2024", "width": 1280, "height": 800},
+    {"file": "provinces.jpg", "title": "Provinces on a phone — West Java leads with 50.35 million people", "width": 390, "height": 844, "mobile": true}
+  ]
+}
